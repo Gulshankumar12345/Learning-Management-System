@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profiles Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #a6e4b9; 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh; 
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px; 
+            margin: 50px auto;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap; 
+            gap: 20px; 
+        }
+
+        .profile {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0); 
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); 
+            width: 350px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            position: relative; 
+            overflow: hidden; 
+        }
+
+        .profile:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .profile img {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            margin-bottom: 20px;
+            border: 3px solid #f39c12; 
+            transition: border-color 0.3s; 
+        }
+
+        .profile:hover img {
+            border-color: #ff8c00; 
+        }
+
+        .profile h2 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.8rem;
+        }
+
+        .profile ul {
+            list-style: none;
+            padding: 0;
+            font-size: 1.1rem;
+            color: #34495e;
+        }
+
+        .profile ul li {
+            margin: 10px 0;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: color 0.3s; 
+        }
+
+        .profile ul li i {
+            margin-right: 10px;
+            color: #f39c12; 
+        }
+
+        .profile ul li:hover {
+            color: #ff8c00; 
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 1rem;
+            color: #7f8c8d;
+            margin-top: 30px; 
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column; 
+                align-items: center;
+            }
+
+            .profile {
+                width: 80%; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="https://via.placeholder.com/120" alt="Gulshan Singh">
+            <h2>Gulshan Singh</h2>
+            <ul>
+                <li><i>🎓</i>Education - B.Tech CSE</li>
+                <li><i>🏫</i>Lovely Professional University</li>
+            </ul>
+        </div>
+
+        <div class="profile">
+            <img src="https://via.placeholder.com/120" alt="Saurav Kumar">
+            <h2>Saurav Kumar</h2>
+            <ul>
+                <li><i>🎓</i>Education - B.Tech CSE</li>
+                <li><i>🏫</i>Lovely Professional University</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        © 2024 Your Site | Designed by You
+    </footer>
+</body>
+</html>

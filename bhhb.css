@@ -1,0 +1,85 @@
+CSS reset/
+*{
+    margin: 0;
+    padding: 0;
+
+}
+/*CSS Variables */
+:root{
+    --navbar-height: 100px;
+
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    background-color:red;
+
+}
+/* Navigation Bar: Logo and Image */
+#logo{
+    margin: 10px 45px;
+
+}
+
+#logo img{
+    height:56px;
+    margin: 3px 6px;
+
+}
+
+#navbar{
+    position: relative;
+
+}
+#navbar ul{
+    display: flex;
+}
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.4;}
+
+
+#navbar ul li{
+    list-style: none;
+    font-size: 2rem;
+}
+#navbar ul li a{
+    color: black;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+#navbar ul li a:hover{
+    color: grey;
+    background-color: aliceblue;
+}
+home{
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+}
+
+
+
+#home h1{
+    color: black;
+    text-align: center;
+    background-color: brown;
+
+}
+
+
+
+
+
+

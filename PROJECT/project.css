@@ -1,0 +1,93 @@
+.body
+{
+    background: gold;
+}
+
+.main{
+    width: 1000px;
+    margin: auto;
+    border: 2px solid red;
+}
+.row1{
+    width: 1000px;
+    height: 186px;
+    background: url("https://media.istockphoto.com/id/1185382671/vector/abstract-blurred-colorful-background.jpg?s=612x612&w=0&k=20&c=3YwJa7lCw-cQ-hviINULUokL9lYU4RuGjMP_E_0N8E4=");
+}
+.row1c1{
+    width: 250px;
+    margin-left: 20px;
+    margin-top: 15px;
+    height: 165;
+    float: left;
+}
+.row1c2{
+    width:400px;
+    text-align: center;
+    font-style: italic;
+    font-size: 18px;
+    padding-top: 50px;
+    height: 100px;
+    float:left;
+    border: 1px solid red;
+}
+
+.row1c3{
+    width: 296px;
+    border: 1px solid red;
+    float: left;
+    height: 132px;
+    margin: 15px;
+    background: url();
+
+}
+.row2{
+    width:1000px;
+    height:50px;
+    background: url();
+
+}
+.row2c1{
+    margin-left: 80px;
+    margin-top:10px;
+    text-align: center;
+    padding-top: 10px;
+    width: 127px;
+    height: 34px;
+    background: url();
+    float: left;
+}
+.row2c2{
+    margin-top: 10px;
+    text-align: centre;
+    padding-top: 10px;
+    margin-left: 20px;
+    width:127px;
+    height:34px;
+    background:url();
+    float: left;
+}
+.row3{
+    width: 1000px;
+    height:240px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 1px solid red;
+}
+.row3left{
+    width: 240px;
+    float: left;
+    margin-left: 10px;
+    height: 240px;
+}
+.row3leftc{
+    width:213px;
+    text-align: center;
+    padding-top: 10px;
+    height: 30px;
+    background:url()
+}
+.row3right{
+    width:750;
+    height:240px;
+    float:left;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #007bff;
+        }
+        .question-container {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px auto;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background-color: blue;
+            color: aqua;
+            font-size: 1.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Math Quiz</h1>
+    <h2>Tick the correct option</h2>
+    
+    <form id="quizForm">
+        <div class="question-container">
+            <div class="question">
+                <h3>A line which cuts a pair of parallel lines is called</h3>
+                <label>
+                    <input type="radio" name="q1" value="tangent" /> Tangent
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="chord" /> Chord
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="traversal" /> Traversal
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="intersector" /> Intersector
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>The average of the first 50 natural numbers is</h3>
+                <label>
+                    <input type="radio" name="q2" value="25.30" /> 25.30
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="25.5" /> 25.5
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="25" /> 25
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="12.25" /> 12.25
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>106 * 106 - 94 * 94 = ?</h3>
+                <label>
+                    <input type="radio" name="q3" value="2004" /> 2004
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="2400" /> 2400
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="1904" /> 1904
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="1906" /> 1906
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>Evaluation of 8^3 * 8^2 * 8^-5 = ?</h3>
+                <label>
+                    <input type="radio" name="q4" value="1" /> 1
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="0" /> 0
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="8" /> 8
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="None" /> None
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>The simplest form of 1.5:2.5 is</h3>
+                <label>
+                    <input type="radio" name="q5" value="6:10" /> 6:10
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="15:25" /> 15:25
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="0.75:1.25" /> 0.75:1.25
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="3:5" /> 3:5
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <script>
+        document.getElementById('quizForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Quiz submitted!'); 
+        });
+    </script>
+</body>
+</html>

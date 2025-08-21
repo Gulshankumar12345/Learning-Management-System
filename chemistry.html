@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemistry Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #007bff;
+        }
+        .question-container {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px auto;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background-color: blue;
+            color: aqua;
+            font-size: 1.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Chemistry Quiz</h1>
+    <h2>Tick the correct option</h2>
+    
+    <form id="quizForm">
+        <div class="question-container">
+            <div class="question">
+                <h3>Formulae of Common Salt</h3>
+                <label>
+                    <input type="radio" name="q1" value="Nacl" /> NaCl
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="Nabr" /> NaBr
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="Hcl" /> HCl
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="NaoH" /> NaOH
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>Which is the strongest acid?</h3>
+                <label>
+                    <input type="radio" name="q2" value="Hcl" /> HCl
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="Nacl" /> NaCl
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="Hbr" /> HBr
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="NaoH" /> NaOH
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>Atomic number of Na?</h3>
+                <label>
+                    <input type="radio" name="q3" value="11" /> 11
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="24" /> 24
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="19" /> 19
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="6" /> 6
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>Atomic number of Cl?</h3>
+                <label>
+                    <input type="radio" name="q4" value="1" /> 1
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="20" /> 20
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="8" /> 8
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="None" /> None
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>Atomic weight of Na?</h3>
+                <label>
+                    <input type="radio" name="q5" value="6" /> 6
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="15.25" /> 15.25
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="22" /> 22
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="23.5" /> 23.5
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <script>
+        document.getElementById('quizForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Quiz submitted!'); // Handle submission logic here
+        });
+    </script>
+</body>
+</html>

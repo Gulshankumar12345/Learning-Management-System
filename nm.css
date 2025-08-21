@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+:root{
+    --navbar-height: 100px;
+
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    background-color:red;
+
+}
+#logo{
+    margin: 10px 45px;
+
+}
+
+#logo img{
+    height:56px;
+    margin: 3px 6px;
+
+}
+#navbar{
+    position: relative;
+    
+
+}
+#navbar ul{
+    display: flex;
+}
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.4;}
+
+
+#navbar ul li{
+    list-style: none;
+    font-size: 2rem;
+    text-align: right;
+}
+#navbar ul li a{
+    color: black;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+#navbar ul li a:hover{
+    color: grey;
+    background-color: aliceblue;
+}
+home{
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    justify-content: center;
+    text-align: center;
+    height: 200px;
+    align-items: center;
+}
+#home::before{
+    content:"";
+    background-color:grey;
+    position: absolute;
+    height: 200px;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.89;
+}
+
+#home h1{
+    color: black;
+    text-align: center;
+    background-color: brown;
+
+}
+
+.h-primary{
+    font-size:2.8rem ;
+    padding: 12px;
+}
+
+.btn{
+    padding:6px 20px ;
+    border: 2px solid white;
+    background-color: white;
+    color: aqua;
+    margin: 17px;
+    font-size: 1.6rem;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.center{
+    text-align: center;
+}
+#artical{
+    font-size: 3.5rem;
+    text-decoration: beige;
+    background-color: gray;
+
+}
+#artical::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.4;
+}
+#artical ul li{
+    list-style: none;
+    font-size: 4.9rem;
+    
+}
+#artical ul li a{
+    color: black;
+    display: block;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 3rem;
+}
+
+
+
+
+#footer{
+    display: flex;
+    align-items: center;
+  
+}
+#footer{
+    position: relative;
+
+}
+#footer ul{
+    display: flex;
+}
+#footer::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.4;    
+}
+
+#footer ul p a{
+    text-align: left;
+    font-size: 1rem;
+}
+#footer ul li{
+    list-style: none;
+    font-size: 2rem;
+}
+#footer ul li a{
+    color: black;
+    display: block;
+    padding: 3px 22px;
+    border-radius: 40px;
+    text-decoration: none;
+}
+#footer ul li a:hover{
+    color: grey;
+    background-color:blueviolet;
+}
+#footer{
+    content: "";
+    position: absolute;
+    padding: 10px 10px 0px 10px;
+    bottom: 10px;
+    width: 100%;
+    height:70px;
+    background-color:gray;
+ 
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #007bff;
+        }
+        .question-container {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px auto;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background-color: blue;
+            color: aqua;
+            font-size: 1.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Physics Quiz</h1>
+    <h2>Only one option is correct</h2>
+    
+    <form id="quizForm">
+        <div class="question-container">
+            <div class="question">
+                <h3>One horse power is equal to</h3>
+                <label>
+                    <input type="radio" value="746 watts" name="q1" /> 746 watts
+                </label><br>
+                <label>
+                    <input type="radio" value="744 watts" name="q1" /> 744 watts
+                </label><br>
+                <label>
+                    <input type="radio" value="745 watts" name="q1" /> 745 watts
+                </label><br>
+                <label>
+                    <input type="radio" value="747 watts" name="q1" /> 747 watts
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>Unit of the intensity of sound is</h3>
+                <label>
+                    <input type="radio" value="Farad" name="q2" /> Farad
+                </label><br>
+                <label>
+                    <input type="radio" value="Decibel" name="q2" /> Decibel
+                </label><br>
+                <label>
+                    <input type="radio" value="ohm" name="q2" /> ohm
+                </label><br>
+                <label>
+                    <input type="radio" value="Pascal" name="q2" /> Pascal
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>What type of waves are light waves?</h3>
+                <label>
+                    <input type="radio" value="Transverse wave" name="q3" /> Transverse wave
+                </label><br>
+                <label>
+                    <input type="radio" value="Longitudinal wave" name="q3" /> Longitudinal wave
+                </label><br>
+                <label>
+                    <input type="radio" value="Both A and B" name="q3" /> Both A and B
+                </label><br>
+                <label>
+                    <input type="radio" value="None" name="q3" /> None
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>The universal law of gravitation was propounded by</h3>
+                <label>
+                    <input type="radio" value="Kepler" name="q4" /> Kepler
+                </label><br>
+                <label>
+                    <input type="radio" value="Galileo" name="q4" /> Galileo
+                </label><br>
+                <label>
+                    <input type="radio" value="Newton" name="q4" /> Newton
+                </label><br>
+                <label>
+                    <input type="radio" value="Copernicus" name="q4" /> Copernicus
+                </label>
+            </div>
+        </div>
+
+        <div class="question-container">
+            <div class="question">
+                <h3>The normal threshold of hearing is around</h3>
+                <label>
+                    <input type="radio" value="60-80 db" name="q5" /> 60-80 db
+                </label><br>
+                <label>
+                    <input type="radio" value="45-60 db" name="q5" /> 45-60 db
+                </label><br>
+                <label>
+                    <input type="radio" value="100-120 db" name="q5" /> 100-120 db
+                </label><br>
+                <label>
+                    <input type="radio" value="25-45 db" name="q5" /> 25-45 db
+                </label>
+            </div>
+        </div>
+        
+        <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <script>
+        document.getElementById('quizForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Quiz submitted!'); 
+        });
+    </script>
+</body>
+</html>
